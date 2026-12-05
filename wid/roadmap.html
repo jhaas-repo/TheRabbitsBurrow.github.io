@@ -18,7 +18,6 @@
         <a href="../">Home</a>
         <a href="./">WID</a>
         <a href="privacy.html">Privacy</a>
-        <a href="beta.html">Beta</a>
         <a href="roadmap.html" aria-current="page">Roadmap</a>
       </nav>
     </div>
@@ -28,19 +27,20 @@
     <p class="breadcrumb"><a href="../">Home</a> · <a href="./">WID</a> · Roadmap</p>
 
     <h1>WID roadmap</h1>
-    <p class="meta">Last updated: 18 November 2026</p>
+    <p class="meta">Last updated: 5 December 2026</p>
     <p class="lead">
       Where WID is headed. Timelines are indicative — privacy and reliability come before new features.
       The core product stays offline-first; anything involving a network will be optional and explicit.
     </p>
 
     <div class="note">
-      <strong>Current focus:</strong> closed / internal beta hardening toward a stable
-      <strong>1.0</strong> with a one-time Full unlock. Feedback from testers shapes the next builds.
+      <strong>WID 1.0 is available on Google Play.</strong>
+      Core vault is stable. Full unlock is a one-time purchase ($5.99).
       This page is a public summary, not a contract.
     </div>
 
     <nav class="roadmap-nav" aria-label="Roadmap sections">
+      <a href="#shipped">Shipped</a>
       <a href="#now">Now</a>
       <a href="#next">Next</a>
       <a href="#later">Later</a>
@@ -48,35 +48,58 @@
       <a href="#not-planned">Not planned</a>
     </nav>
 
-    <section class="roadmap-milestone" aria-label="Next milestone">
+    <section class="roadmap-milestone" aria-label="Current release">
       <div>
         <strong>WID 1.0</strong>
-        <span>Stable core vault with one-time Full unlock</span>
+        <span>Stable offline vault with one-time Full unlock</span>
       </div>
-      <span class="status-label">Next milestone</span>
+      <span class="status-label">Available</span>
     </section>
 
     <div class="roadmap-status">
-      <section class="roadmap-column" id="now">
-        <span class="status-label">In progress</span>
-        <h2>Now — toward 1.0</h2>
-        <p>Hardening the core before the stable release.</p>
+      <section class="roadmap-column" id="shipped">
+        <span class="status-label">Shipped</span>
+        <h2>In 1.0</h2>
+        <p>What the production app includes today.</p>
 
         <div class="roadmap-item">
-          <strong>Beta hardening</strong>
-          <span>Unlock protection, restore without lost drafts, biometric opt-in, security log, and attachment polish.</span>
+          <strong>Offline encrypted vault</strong>
+          <span>Notes, passwords, accounts, contacts, and documents stored only on your device.</span>
         </div>
         <div class="roadmap-item">
           <strong>One-time Full unlock</strong>
-          <span>Unlimited contacts and codes, encrypted backup, and higher attachment limits.</span>
+          <span>$5.99 via Google Play. Unlimited entries, contacts, emergency codes, encrypted backup, and a higher attachment limit.</span>
         </div>
         <div class="roadmap-item">
-          <strong>Store and About polish</strong>
-          <span>Clear Play listing, app website links, and complete privacy and data-safety answers.</span>
+          <strong>Emergency access</strong>
+          <span>Trusted contacts, recovery codes with a waiting period, and a shareable emergency kit.</span>
         </div>
         <div class="roadmap-item">
-          <strong>Stable 1.0</strong>
-          <span>Feature freeze on the core vault, followed by critical fixes only.</span>
+          <strong>Security controls</strong>
+          <span>Master passphrase, optional biometric unlock, auto-lock, attempt lockout, and an on-device security log.</span>
+        </div>
+        <div class="roadmap-item">
+          <strong>Encrypted backup</strong>
+          <span>Export and import entries and attachments (Full version). Contacts are not included.</span>
+        </div>
+      </section>
+
+      <section class="roadmap-column" id="now">
+        <span class="status-label">In progress</span>
+        <h2>Now — after 1.0</h2>
+        <p>Stability and polish from real-world use.</p>
+
+        <div class="roadmap-item">
+          <strong>Bug fixes and reliability</strong>
+          <span>Critical and high-priority issues from production users.</span>
+        </div>
+        <div class="roadmap-item">
+          <strong>Store and listing polish</strong>
+          <span>Screenshots, descriptions, and data-safety answers kept in sync with the live app.</span>
+        </div>
+        <div class="roadmap-item">
+          <strong>About and website links</strong>
+          <span>Clear path from the app to this site and the privacy policy.</span>
         </div>
       </section>
 
@@ -86,16 +109,16 @@
         <p>Focused improvements after the core is stable.</p>
 
         <div class="roadmap-item">
-          <strong>Richer Emergency Kit</strong>
-          <span>QR code support, owner labels, and clearer prepared-for branding.</span>
-        </div>
-        <div class="roadmap-item">
           <strong>Emergency Kit PDF</strong>
           <span>A printable kit with instructions, waiting-period guidance, and an optional code area.</span>
         </div>
         <div class="roadmap-item">
+          <strong>Richer Emergency Kit</strong>
+          <span>QR code support, owner labels, and clearer prepared-for branding.</span>
+        </div>
+        <div class="roadmap-item">
           <strong>Single-item PDF</strong>
-          <span>Share one selected entry without exposing the whole vault.</span>
+          <span>Share one selected entry (for example insurance details) without exposing the whole vault.</span>
         </div>
         <div class="roadmap-item">
           <strong>Biometric choices</strong>
@@ -122,7 +145,7 @@
 
         <details class="roadmap-item">
           <summary><strong>Multi-device encrypted sync</strong></summary>
-          <span>Optional end-to-end encrypted sync, without changing the offline-first experience. May be subscription-based.</span>
+          <span>Optional end-to-end encrypted sync, without changing the offline-first experience. Likely a separate subscription, not part of the one-time Full unlock.</span>
         </details>
         <div class="roadmap-item">
           <strong>Multiple vaults</strong>
@@ -153,23 +176,23 @@
       <section class="roadmap-column" id="version">
         <span class="status-label">Version sketch</span>
         <h2>Release intent</h2>
-        <p>A simplified view of the planned release stages.</p>
+        <p>A simplified view of release stages.</p>
 
         <div class="roadmap-item">
-          <strong>0.9.x — Beta</strong>
-          <span>Internal and closed-beta hardening.</span>
-        </div>
-        <div class="roadmap-item">
           <strong>1.0 — Stable</strong>
-          <span>Core vault and one-time Full unlock.</span>
+          <span>Core vault and one-time Full unlock. Available now.</span>
         </div>
         <div class="roadmap-item">
           <strong>1.1 — Export</strong>
           <span>PDF kit and single-item PDF sharing.</span>
         </div>
         <div class="roadmap-item">
+          <strong>1.x — Polish</strong>
+          <span>Accessibility, biometric options, stronger backups, and security log improvements.</span>
+        </div>
+        <div class="roadmap-item">
           <strong>2.0 — Expansion</strong>
-          <span>Sync, multiple vaults, or additional platforms if priorities support it.</span>
+          <span>Optional multi-device sync, multiple vaults, or additional platforms if priorities support it.</span>
         </div>
       </section>
     </div>
@@ -192,8 +215,8 @@
     </section>
 
     <p class="meta roadmap-footer">
-      Questions or beta interest? See the <a href="beta.html">beta tester notes</a>
-      or the <a href="privacy.html">privacy policy</a>.
+      Questions? See the <a href="privacy.html">privacy policy</a>
+      or email therabbitsburrow7@gmail.com.
       Development issues are tracked on
       <a href="https://github.com/jhaas-repo/WID-Android/issues">GitHub</a>.
     </p>
@@ -204,7 +227,6 @@
       <p>
         <a href="./">WID</a> ·
         <a href="privacy.html">Privacy Policy</a> ·
-        <a href="beta.html">Beta</a> ·
         <a href="roadmap.html">Roadmap</a>
       </p>
     </div>
